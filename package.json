@@ -1,0 +1,22 @@
+{
+  "name": "premium-suites-website",
+  "version": "1.0.0",
+  "description": "Premium Suites ev pansiyonu website",
+  "main": "index.html",
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "start-win": "python -m http.server 8000",
+    "dev": "python3 -m http.server 8000"
+  },
+  "keywords": [
+    "premium-suites",
+    "ev-pansiyonu",
+    "konaklama",
+    "responsive",
+    "html",
+    "css",
+    "javascript"
+  ],
+  "author": "Premium Suites",
+  "license": "Private"
+}

@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Konforlu ve modern ev pansiyonu. Şehrin merkezinde huzurlu konaklama deneyimi.">
+    <meta name="keywords" content="ev pansiyonu, konaklama, airbnb, otantik deneyim">
+    <title>Premium Suites | Konforlu Konaklama</title>
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico"> 
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2><i class="fas fa-home"></i> Premium Suites</h2>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link">Ana Sayfa</a>
+                <a href="#about" class="nav-link">Hakkımızda</a>
+                <a href="#rooms" class="nav-link">Odalarımız</a>
+                <a href="#gallery" class="nav-link">Galeri</a>
+                <a href="#contact" class="nav-link">İletişim</a>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Ana sayfa -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Evinizin Sıcaklığında Konaklama</h1>
+            <p>Şehrin kalbinde, konforlu ve otantik bir deneyim yaşayın</p>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn btn-primary">Rezervasyon Yap</a>
+                <a href="#gallery" class="btn btn-secondary">Galeriyi İncele</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2>Neden Bizi Seçmelisiniz?</h2>
+                <p>Konforlu konaklama deneyimi için her detayı düşündük</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="card-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3>Merkezi Konum</h3>
+                    <p>Şehrin en güzel yerlerine yürüme mesafesinde, ulaşım kolay</p>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon">
+                        <i class="fas fa-wifi"></i>
+                    </div>
+                    <h3>Ücretsiz WiFi</h3>
+                    <p>Hızlı ve güvenilir internet bağlantısı</p>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3>Kahvaltı Dahil</h3>
+                    <p>Ev yapımı lezzetli kahvaltı seçenekleri</p>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon">
+                        <i class="fas fa-car"></i>
+                    </div>
+                    <h3>Ücretsiz Park</h3>
+                    <p>Güvenli ve ücretsiz otopark imkanı</p>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>24/7 Destek</h3>
+                    <p>Her an ulaşabileceğiniz yardım hattı</p>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Güvenli Ortam</h3>
+                    <p>Temiz ve güvenli konaklama alanı</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="rooms" class="rooms">
+        <div class="container">
+            <div class="section-header">
+                <h2>Odalarımız</h2>
+                <p>İhtiyaçlarınıza uygun oda seçenekleri</p>
+            </div>
+            <div class="rooms-grid">
+                <div class="room-card">
+                    <div class="room-image">
+                        <img src="images/room1.jpg" alt="Tek Kişilik Oda" loading="lazy">
+                        <div class="room-overlay">
+                            <button class="view-btn" onclick="openGallery(0)">
+                                <i class="fas fa-eye"></i> Detaylı İncele
+                            </button>
+                        </div>
+                    </div>
+                    <div class="room-content">
+                        <h3>Tek Kişilik Oda</h3>
+                        <div class="room-features">
+                            <span><i class="fas fa-bed"></i> 1 Tek Kişilik Yatak</span>
+                            <span><i class="fas fa-bath"></i> Özel Banyo</span>
+                            <span><i class="fas fa-tv"></i> Smart TV</span>
+                        </div>
+                        <div class="room-price">
+                            <span class="price">₺250</span>
+                            <span class="period">/ gece</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="room-card">
+                    <div class="room-image">
+                        <img src="images/room2.jpg" alt="Çift Kişilik Oda" loading="lazy">
+                        <div class="room-overlay">
+                            <button class="view-btn" onclick="openGallery(1)">
+                                <i class="fas fa-eye"></i> Detaylı İncele
+                            </button>
+                        </div>
+                    </div>
+                    <div class="room-content">
+                        <h3>Çift Kişilik Oda</h3>
+                        <div class="room-features">
+                            <span><i class="fas fa-bed"></i> 1 Çift Kişilik Yatak</span>
+                            <span><i class="fas fa-bath"></i> Özel Banyo</span>
+                            <span><i class="fas fa-tv"></i> Smart TV</span>
+                            <span><i class="fas fa-coffee"></i> Mini Bar</span>
+                        </div>
+                        <div class="room-price">
+                            <span class="price">₺350</span>
+                            <span class="period">/ gece</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="room-card">
+                    <div class="room-image">
+                        <img src="images/room3.jpg" alt="Aile Odası" loading="lazy">
+                        <div class="room-overlay">
+                            <button class="view-btn" onclick="openGallery(2)">
+                                <i class="fas fa-eye"></i> Detaylı İncele
+                            </button>
+                        </div>
+                    </div>
+                    <div class="room-content">
+                        <h3>Aile Odası</h3>
+                        <div class="room-features">
+                            <span><i class="fas fa-bed"></i> 2 Yatak</span>
+                            <span><i class="fas fa-bath"></i> Özel Banyo</span>
+                            <span><i class="fas fa-tv"></i> Smart TV</span>
+                            <span><i class="fas fa-couch"></i> Oturma Alanı</span>
+                        </div>
+                        <div class="room-price">
+                            <span class="price">₺450</span>
+                            <span class="period">/ gece</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galeri -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <div class="section-header">
+                <h2>Galeri</h2>
+                <p>Premium süitlerden görüntüler</p>
+            </div>
+            <div class="gallery-grid" id="gallery-grid">
+                <!-- JS ile gelecek -->
+            </div>
+        </div>
+    </section>
+
+    <!-- İletişim & Rezervasyon -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Rezervasyon & İletişim</h2>
+                <p>Size en uygun tarihleri seçin, biz sizi arayalım</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-card">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h3>Adres</h3>
+                        <p>Merkez Mahallesi, Güzel Sokak No:15<br>34000 İstanbul, Türkiye</p>
+                    </div>
+                    <div class="info-card">
+                        <i class="fas fa-phone"></i>
+                        <h3>Telefon</h3>
+                        <p>+90 212 555 0123</p>
+                    </div>
+                    <div class="info-card">
+                        <i class="fas fa-envelope"></i>
+                        <h3>E-posta</h3>
+                        <p>info@premiumsuites.com</p>
+                    </div>
+                    <div class="info-card">
+                        <i class="fas fa-clock"></i>
+                        <h3>Check-in / Check-out</h3>
+                        <p>Giriş: 14:00<br>Çıkış: 11:00</p>
+                    </div>
+                </div>
+                
+                <div class="reservation-form">
+                    <form id="reservationForm">
+                        <div class="form-group">
+                            <label for="fullName">Ad Soyad *</label>
+                            <input type="text" id="fullName" name="fullName" required>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">E-posta *</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Telefon *</label>
+                                <input type="tel" id="phone" name="phone" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="checkin">Giriş Tarihi *</label>
+                                <input type="date" id="checkin" name="checkin" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="checkout">Çıkış Tarihi *</label>
+                                <input type="date" id="checkout" name="checkout" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="guests">Misafir Sayısı *</label>
+                                <select id="guests" name="guests" required>
+                                    <option value="">Seçiniz</option>
+                                    <option value="1">1 Kişi</option>
+                                    <option value="2">2 Kişi</option>
+                                    <option value="3">3 Kişi</option>
+                                    <option value="4">4 Kişi</option>
+                                    <option value="5">5+ Kişi</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="roomType">Oda Tercihi</label>
+                                <select id="roomType" name="roomType">
+                                    <option value="">Seçiniz</option>
+                                    <option value="single">Tek Kişilik Oda</option>
+                                    <option value="double">Çift Kişilik Oda</option>
+                                    <option value="family">Aile Odası</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Özel İstekler</label>
+                            <textarea id="message" name="message" rows="4" placeholder="Özel isteklerinizi buraya yazabilirsiniz..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-submit">
+                            <i class="fas fa-paper-plane"></i> Rezervasyon Talebi Gönder
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3><i class="fas fa-home"></i> Premium Suites</h3>
+                    <p>Konforlu konaklama deneyimi için doğru adres</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Hızlı Linkler</h4>
+                    <ul>
+                        <li><a href="#home">Ana Sayfa</a></li>
+                        <li><a href="#about">Hakkımızda</a></li>
+                        <li><a href="#rooms">Odalarımız</a></li>
+                        <li><a href="#gallery">Galeri</a></li>
+                        <li><a href="#contact">İletişim</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>İletişim</h4>
+                    <p><i class="fas fa-phone"></i> +90 212 555 0123</p>
+                    <p><i class="fas fa-envelope"></i> info@premiumsuites.com</p>
+                    <p><i class="fas fa-map-marker-alt"></i> İstanbul, Türkiye</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Premium Suites. Tüm hakları saklıdır.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Galeri pop-up -->
+    <div id="galleryModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeGallery()">&times;</span>
+            <img id="modalImage" src="" alt="Gallery Image">
+            <div class="modal-nav">
+                <button class="prev-btn" onclick="prevImage()">&#10094;</button>
+                <button class="next-btn" onclick="nextImage()">&#10095;</button>
+            </div>
+            <div class="image-counter">
+                <span id="imageCounter">1 / 1</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
